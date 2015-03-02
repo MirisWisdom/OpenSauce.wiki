@@ -1,42 +1,44 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the OpenSauce Wiki!
 
-## Wiki features
+Here you will find the documentation that accompanies OpenSauce. If anything is missing or you think that there is something wrong with the documentation let us know an we'll see about rectifying the issue.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+## The Codebase
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+The OpenSauce codebase is a constantly evolving beast, and it has it's nuances and requirement's the same as any other project.
 
-Go ahead and try:
+- [History](Code/Doc_Code_History)
+- [Using the Code](Code/Doc_Code_UsingTheCode)
+- [Coding Standards](Code/Doc_Code_CodingStandards)
+- [Source Tree Setup](Code/Doc_Code_SourceTree)
+- [Visual Studio Setup](Code/Doc_Code_VisualStudioSetup)
 
-```
-$ hg clone https://KornnerStudios@bitbucket.org/KornnerStudios/opensauce-release/wiki
-```
+## Halo Custom Edition
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+Currently Halo Custom Edition is the primary target for OpenSauce (Work had been done for Halo 2 but since that game bombed we don't do anything for it any more).
 
-## Syntax highlighting
+- [Home](Halo1/Doc_Halo1_Home)
 
+## Licensing
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+OpenSauce is [licensed under GPLv3](http://www.gnu.org/licenses/lgpl.html). The main reasoning behind this is to force the community to share derivative works.
 
-[Pygments]: http://pygments.org/
+Another major bullet is the fact that the engine extensions (eg, OpenSauce for Halo1\_CE) don't allow for additional plugins. So a third party can't create their own special little modification and have it plug into the existing engine extension binary. The codebase is far too developed to mould it into something that _could_ support such functionality.
 
+Due to the fact that the Blam engine is a closed source system to multiple games, everyone benefits from shared research.
 
-Here's an example of some Python code:
+Sometimes, people create really cool food based on different mixtures of other's recipes. The same goes for code. With all derived works requiring source modifications to be released, we can see if there are things which we would like to see integrated into the main source tree of OpenSauce (a good example was the PostProcessing render modifications for Halo1\_CE).
 
-```
-#!python
+### Exemptions
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+There are two ways to be exempted from any facets of the GPL license currently used:
 
+* You were originally a developer for an official Blam engine based game (namely, Bungie). Without you, this codebase would not be, so feel free to do as you please with what you see or what you do.
+* You provide enough reason to Kornner Studios for why your modifications should be exempt from public source sharing.
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+What would be a good reason for gaining exemption? If in case you're developing new networking or cheat detection code which requires algorithms to be kept under wraps.
 
+### Conclusion
 
-Have fun!
+The Blam engine is a fracking fun engine to play with. As gamers and modders alike, everyone should have the same chance to play within the same sandbox as long as such playing isn't wrecking the good times of others. The Halo modding community doesn't have the resources found in other engine communities (say, Source engine) where there is official documentation and tools (well, some Halo games come with _some_ of said things...but their usefulness is debatable). So we're left to work with each other to make our own tools for an existing sandbox.Hal,
