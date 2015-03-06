@@ -12,9 +12,17 @@ Next, you'll need the June 2010 version of the [DirectX SDK](http://www.microsof
 
 Finally, you'll need the [C++ Boost](http://www.boost.org/) libraries. At the time of writing, we're using version 1.55. The project will look for boost under `C:\Program Files (x86)\boost\boost_1_55_0`, and you will need to have compiled all of boost for Visual C++ 12, with the default function call type set to `stdcall`:
 
-To compile boost open a command prompt in your `boost_1_55_0` directory and run:
+You can download a [prebuilt copy](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download) of boost to get started faster. (Note: You'll want the 32bit version!)
 
-`bjam.exe toolset=msvc-12.0 cxxflags=/Gz --build-type=complete define=_SCL_SECURE_NO_WARNINGS,BOOST_NO_EXCEPTIONS,BOOST_FILESYSTEM_NO_DEPRECATED`
+Once you've installed boost, open a command prompt in your `boost_1_55_0` directory and run:
+
+
+```
+#!sh
+
+bjam.exe toolset=msvc-12.0 cxxflags=/Gz --build-type=complete define=_SCL_SECURE_NO_WARNINGS,BOOST_NO_EXCEPTIONS,BOOST_FILESYSTEM_NO_DEPRECATED
+```
+
 
 NOTE: not all binary libraries appear to be able to compile with these defines (likely due to `NO_EXCEPTIONS`).
 
