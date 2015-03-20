@@ -60,7 +60,3 @@ In the lastest OpenSDK they have some code that won't compile under OpenSauce's 
 ### OpenSauce Xenon
 
 Chances are high that all code found in the Xenon part of the codebase references the XDK. You'll need that to compile the projects.
-
-### Visual Leak Detector
-
-The project does also require Visual Leak Detector to successfully compile. (Original devs never included this?)
