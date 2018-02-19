@@ -2,7 +2,7 @@
 
 This wiki entry should give you the run down of how the code is configured and what you need (and optionally need) to have in order to compile the code
 
-If you already have a clone of the codebase, you can run the [PrereqChecks.bat](https://bitbucket.org/KornnerStudios/opensauce/raw/baf862ae95b2cb58b6bb0f669cc85e94de74847e/bin/_scripts/PrereqChecks.bat) script to verify your machine is ready for working with the code. There are _some_ libraries it can't check for, however (refer to the bat source for more).
+If you already have a clone of the codebase, you can run the [PrereqChecks.bat](https://bitbucket.org/KornnerStudios/opensauce-release/src/ce9fd5241f65e90550f5dcd5f6b97b240afcdcde/bin/_scripts/PrereqChecks.bat) script to verify your machine is ready for working with the code. There are _some_ libraries it can't check for, however (refer to the bat source for more).
 
 ## Base Requirements
 
