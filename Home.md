@@ -8,17 +8,17 @@ Here you will find the documentation that accompanies OpenSauce. If anything is 
 
 The OpenSauce codebase is a constantly evolving beast, and it has its nuances and requirements—the same as any other project.
 
-- [History](Code/Doc_Code_History)
-- [Using the Code](Code/Doc_Code_UsingTheCode)
-- [Coding Standards](Code/Doc_Code_CodingStandards)
-- [Source Tree Setup](Code/Doc_Code_SourceTree)
-- [Visual Studio Setup](Code/Doc_Code_VisualStudioSetup)
+- [History](Doc_Code_History)
+- [Using the Code](Doc_Code_UsingTheCode)
+- [Coding Standards](Doc_Code_CodingStandards)
+- [Source Tree Setup](Doc_Code_SourceTree)
+- [Visual Studio Setup](Doc_Code_VisualStudioSetup)
 
 ## Halo Custom Edition
 
 Currently, Halo Custom Edition is the primary target of OpenSauce. In the distant past, work had been done for OpenSauce for Halo 2, but that game bombed so we don't do anything for it any more.
 
-- [Home](Halo1/Doc_Halo1_Home)
+- [Home](Doc_Halo1_Home)
 
 ## Licensing
 
