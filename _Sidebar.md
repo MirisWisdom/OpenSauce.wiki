@@ -25,7 +25,7 @@
     * Map Download
       * [Overview](https://github.com/yumiris/OpenSauce/wiki/Doc_Halo1_MapDownload)
       * [Server Hosting](https://github.com/yumiris/OpenSauce/wiki/Doc_Halo1_MapDownloadHost)
-      * [Master Server Hosting]https://github.com/yumiris/OpenSauce/wiki/Doc_Halo1_MapDownloadMasterServer
+      * [Master Server Hosting](https://github.com/yumiris/OpenSauce/wiki/Doc_Halo1_MapDownloadMasterServer)
       * [Client Usage](https://github.com/yumiris/OpenSauce/wiki/Doc_Halo1_MapDownloadClient)
   * Programmers
     * [Visual Studio Setup](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_VisualStudioSetup)
