@@ -12,7 +12,7 @@ The download will take a variable amount of time, depending on the size of the m
 
 Should the server switch to a map you do not have, you will be disconnected from the server, the map will be downloaded and then the game will try to reconnect to the server. In this situation the server will treat this as you leaving the game and then reconnecting.
 
-## Things to note##
+## Things to note
 
 * Due to the variable connection speeds people have it is quite possible that whilst downloading a map the server may switch to another map that you do not have. When this happens your current download will continue and complete as normal, the game will attempt to connect to the server, and a new download process will begin.
 * There is currently no way to know what version of a map the server is running. The map to download is selected using its name only. This means there will be occasions where a server is running a different version of a map than is available on the master servers. The game will still download the map but you will be unable to join the game as your map will not not match the one on the server. In this situation you will have to get the map the server is running manually.
