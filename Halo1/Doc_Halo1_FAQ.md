@@ -33,4 +33,4 @@ User of OS for HaloCE? Have questions or problems? Check the list below before v
 
 ## Editing your settings
 
-* You can edit your OS settings via the OpenSauce UI which is accessible by pressing the F7 key. Pressing F7 on the main menu or pause menu will give you a list of settings to change. When you press F7 whilst in-game you will get a dialog for the settings that pertain to gameplay.
+* You can edit your OS settings via the OpenSauce UI which is accessible by pressing the F7 key. Pressing F7 on the main menu or pause menu will give you a list of settings to change. When you press F7 whilst in-game you will get a dialog for the settings that pertain to gameplay. NOTE: Open Sauce 4.0 has a bug that forces motion blur on when you press F7 in a menu.
