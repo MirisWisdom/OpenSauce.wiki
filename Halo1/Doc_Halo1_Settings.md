@@ -16,10 +16,10 @@ The user settings file controls options that change the features available in th
 
 ### Cache Files ###
 
-*Node* | *Usage*
-- | -
-`<CheckYeloFilesFirst>` | Set this to true if you want the game to load the .yelo file when a .map with the same file name exists.
-`<MainMenuScenario>` | Set this to the scenario name of the ui map you wish OS to use. Eg, the scenario name for the stock `ui.map` is `levels\ui\ui`. If you had a map `ui_custom.map` and its scenario name was `levels\ui\ui_custom`, you would set the attribute like so: `<MainMenuScenario>levels\ui\ui<MainMenuScenario/>`
+| *Node*                  | *Usage* |
+|-------------------------|---------|
+| `<CheckYeloFilesFirst>` | Set this to true if you want the game to load the .yelo file when a .map with the same file name exists.
+| `<MainMenuScenario>`    | Set this to the scenario name of the ui map you wish OS to use. Eg, the scenario name for the stock `ui.map` is `levels\ui\ui`. If you had a map `ui_custom.map` and its scenario name was `levels\ui\ui_custom`, you would set the attribute like so: `<MainMenuScenario>levels\ui\ui<MainMenuScenario/>`
 
 ### Rasterizer
 
@@ -27,45 +27,45 @@ The `<Rasterizer>` node contains all of the settings that relate to the graphica
 
 `<GBuffer>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether the GBuffer is enabled or not.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Controls whether the GBuffer is enabled or not.
 
 `<Upgrades>` node:
 
-*Node* | *Usage*
-- | -
-`<MaximumRenderedTriangles>` | When set to true, this increases the maximum number of triangles the game can render in a single frame.
+| *Node*                       | *Usage* |
+|------------------------------|---------|
+| `<MaximumRenderedTriangles>` | When set to true, this increases the maximum number of triangles the game can render in a single frame.
 
 #### Shader Extensions
 
 The `<ShaderExtensions>` element contains settings that control whether the rendering additions added by Open Sauce are enabled or not.
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Global control over whether the shader extensions are enabled or not.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Global control over whether the shader extensions are enabled or not.
 
 `<Object>` node:
 
-*Node* | *Usage*
-- | -
-`<NormalMaps>` | Toggles whether normal maps on shader_model's are enabled
+| *Node*             | *Usage* |
+|--------------------|---------|
+`<NormalMaps>`       | Toggles whether normal maps on shader_model's are enabled
 `<DetailNormalMaps>` | Toggles whether detail normal maps on shader_model's are enabled
-`<SpecularMaps>` | Toggles whether specular color maps on shader_model's are enabled
+`<SpecularMaps>`     | Toggles whether specular color maps on shader_model's are enabled
 `<SpecularLighting>` | Toggles whether specular lighting on shader_model's is enabled
 
 `<Environment>` node:
 
-*Node* | *Usage*
-- | -
-`<DiffuseDirectionalLightmaps>` | Toggles whether diffuse directional lightmaps are enabled
-`<SpecularDirectionalLightmaps>` | Toggles whether specular directional lightmaps are enabled
+| *Node*                           | *Usage* |
+|----------------------------------|---------|
+| `<DiffuseDirectionalLightmaps>`  | Toggles whether diffuse directional lightmaps are enabled
+| `<SpecularDirectionalLightmaps>` | Toggles whether specular directional lightmaps are enabled
 
 `<Effect>` node:
 
-*Node* | *Usage*
-- | -
-`<DepthFade>` | Toggles whether effect depth fading is enabled
+| *Node*        | *Usage* |
+|---------------|---------|
+| `<DepthFade>` | Toggles whether effect depth fading is enabled
 
 #### Post Processing
 
@@ -73,65 +73,65 @@ The `<PostProcessing>` node contains settings that control the post processing s
 
 `<MotionBlur>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether motion blur is enabled.
-`<BlurAmount>` | Controls how much blurring is applied.
+| *Node*         | *Usage* |
+|----------------|---------|
+| `<Enabled>`    | Controls whether motion blur is enabled.
+| `<BlurAmount>` | Controls how much blurring is applied.
 
 `<Bloom>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether bloom is enabled.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Controls whether bloom is enabled.
 
 `<AntiAliasing>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether anti-aliasing is enabled.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Controls whether anti-aliasing is enabled.
 
 `<ExternalEffects>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether external user effects are enabled.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Controls whether external user effects are enabled.
 
 `<MapEffects>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether map based effects are enabled.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Controls whether map based effects are enabled.
 
 ### Camera
 
-*Node* | *Usage*
-- | -
-`<FieldOfView>` | The players field of view in degrees.
-`<IgnoreFOVChangeInCinematics>` | Controls whether the players FOV should be stock during cinematics.
-`<IgnoreFOVChangeInMainMenu>` | Controls whether the players FOV should be stock whilst on the main menu.
+| *Node*                          | *Usage*
+|---------------------------------|-------
+| `<FieldOfView>`                 | The players field of view in degrees.
+| `<IgnoreFOVChangeInCinematics>` | Controls whether the players FOV should be stock during cinematics.
+| `<IgnoreFOVChangeInMainMenu>`   | Controls whether the players FOV should be stock whilst on the main menu.
 
 ### Networking
 
 `<GameSpy>` node:
 
-*Node* | *Usage*
-- | -
-`<NoUpdateCheck>` | Controls whether the game should check for updates.
+| *Node*            | *Usage* |
+|-------------------|---------|
+| `<NoUpdateCheck>` | Controls whether the game should check for updates.
 
 `<MapDownload>` node:
 
-*Node* | *Usage*
-- | -
-`<Enabled>` | Controls whether map downloads are enabled.
+| *Node*      | *Usage* |
+|-------------|---------|
+| `<Enabled>` | Controls whether map downloads are enabled.
 
 ### HUD
 
-*Node* | *Usage*
-- | -
-`<ShowHUD>` | Controls whether the HUD should be displayed.
-`<ScaleHUD>` | Controls whether the HUD should be scaled.
-`<HUDScale><X>` | Controls the scale of the HUD on the X axis.
-`<HUDScaleY><Y>` | Controls the scale of the HUD on the Y axis.
+| *Node*           | *Usage* |
+|------------------|---------|
+| `<ShowHUD>`      | Controls whether the HUD should be displayed.
+| `<ScaleHUD>`     | Controls whether the HUD should be scaled.
+| `<HUDScale><X>`  | Controls the scale of the HUD on the X axis.
+| `<HUDScaleY><Y>` | Controls the scale of the HUD on the Y axis.
 
 ## OS\_Settings.Server.xml
 
@@ -153,28 +153,28 @@ Each profile must have a unique name, which is used in a command line argument a
 
 ### Profile
 
-*Node* | *Usage*
-- | -
-Name | A unique string identifier for the profile.
+| *Node* | *Usage* |
+|--------|---------|
+| Name   | A unique string identifier for the profile.
 
 `<Paths>` node:
 
-*Node* | *Usage*
-- | -
-`<Root>` | Defines the directory to use as the root directory, which affects where compiled maps are saved to.
-`<DataDirectory>` | Sets the path to use as the location of the data directory.
-`<MapsDirectory>` | Sets the path to use when saving a compile map file.
-`<TagsDirectory>` | Sets the path to use as the location of the tags directory.
+| *Node*            | *Usage* |
+|-------------------|---------|
+| `<Root>`          | Defines the directory to use as the root directory, which affects where compiled maps are saved to.
+| `<DataDirectory>` | Sets the path to use as the location of the data directory.
+| `<MapsDirectory>` | Sets the path to use when saving a compile map file.
+| `<TagsDirectory>` | Sets the path to use as the location of the tags directory.
 
 ### Tool
 
-*Node* | *Usage*
-- | -
-DisableExceptionHandling | Control's whether exception handling should be disabled.
-DoFullCrashdump | Control's whether a full crash dump should be saved when a crash occurs.
+| *Node*                   | *Usage* |
+|--------------------------|---------|
+| DisableExceptionHandling | Control's whether exception handling should be disabled.
+| DoFullCrashdump          | Control's whether a full crash dump should be saved when a crash occurs.
 
 ### Sapien
 
-*Node* | *Usage*
-- | -
-AffinityMask | Sets which processor Sapien should use on a multi-processor computer.
+| *Node*       | *Usage* |
+|--------------|---------|
+| AffinityMask | Sets which processor Sapien should use on a multi-processor computer.
