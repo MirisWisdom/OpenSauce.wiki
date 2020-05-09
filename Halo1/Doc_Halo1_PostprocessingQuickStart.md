@@ -16,8 +16,7 @@ Basic work flow overview:
 
 For the sake of this being a quick start guide we will be using a simple tint shader. Copy the following HLSL to a text file and save it as `my_tint.fx` in your "data\postprocess\shaders" folder.
 
-```
-#!cpp
+```cpp
 #include "includes\vertex_shaders.fx"
 
 texture tex_Source	: TEXSOURCE;
@@ -64,8 +63,7 @@ Open a command prompt in your HEK installation directory (typically your Halo CE
 
 The `shader_postprocess_generic` tag provides an interface between the shader variables and the designer, allowing you to change the variable values from OS Guerilla. Run OS Guerilla now and open the `my_tint.shader_postprocess_generic` tag. We are going to add variable entries for the 2 variables in our tint shader:
 
-```
-#!cpp
+```cpp
 float 	blend_amount = 0.8f;
 float4	tint_color = { 0.7f, 0.7f, 1.0f, 1.0f };
 ```
