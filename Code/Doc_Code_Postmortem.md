@@ -1,8 +1,8 @@
 # Introduction
 
-For those of you who don't know, OpenSauce is an open source project(**1**) for the modification of Halo, primarily Halo 1's Custom Edition (the real Halo CE). Our modifications are not just about changing values in the game's level files. The majority of our code is for changing and extending the actual engine's code.
+For those of you who don't know, OpenSauce is an open source project<sup>[1](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup> for the modification of Halo, primarily Halo 1's Custom Edition (the real Halo CE). Our modifications are not just about changing values in the game's level files. The majority of our code is for changing and extending the actual engine's code.
 
-The goals of the project when it started off in 2004/05 (back then only known as Project Yelo) were to create a sort of 'Garry's mod' for Halo CE(**2**). A simple tool(**3**) that allowed you to manipulate objects ingame, plus a few other utilities like switching to third person (the main Halo series is a FPS after all).
+The goals of the project when it started off in 2004/05 (back then only known as Project Yelo) were to create a sort of 'Garry's mod' for Halo CE<sup>[2](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup>. A simple tool<sup>[3](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup> that allowed you to manipulate objects in-game, plus a few other utilities like switching to third person (the main Halo series is a FPS after all).
 
 However, the project really started to explode in growth
 
@@ -14,9 +14,9 @@ One of the main reasons we've stuck with HaloCE as our primary development targe
 
 ### Footnotes
 
-1. Initially our codebase was entirely open source, but we've since closed public access in between major releases. We've also been re-evaluating switching from a GPLv3 license to something more like MIT.
-2. I can't claim credit for the initial idea of Project Yelo. A guy in the community named bitterbanana was the one who came to me and purposed working on a Garry's mod-type tool for HaloCE. All I had to do was say 'yes' and share my reverse engineered knowledge of the engine, which had been accumulating since 2002.
-3. Implemented via a DirectX hook.
+##### 1. Initially our codebase was entirely open source, but we've since closed public access in between major releases. We've also been re-evaluating switching from a GPLv3 license to something more like MIT.
+##### 2. I can't claim credit for the initial idea of Project Yelo. A guy in the community named bitterbanana was the one who came to me and purposed working on a Garry's mod-type tool for HaloCE. All I had to do was say 'yes' and share my reverse engineered knowledge of the engine, which had been accumulating since 2002.
+##### 3. Implemented via a DirectX hook.
 
 # Outlining
 
