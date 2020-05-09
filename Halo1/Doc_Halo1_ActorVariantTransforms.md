@@ -138,7 +138,7 @@ The target block sets up the actor variant to create, the state of the created a
 | transform in anim        | string        | The name of the animation to play on the new actor.
 | vitality inheritance     | enum          | Controls whether the new actor should inherit the old actor's health/shield amount.
 | vitality override        | enum          | Controls whether the new actor's health/shield should be overridden.
-| shield override          | real          | When the new actors shield should be overidden, this sets the amount.
+| shield override          | real          | When the new actors shield should be overridden, this sets the amount.
 | health override          | real          | When the new actors health should be overidden, this sets the amount.
 
 The selection chance for targets controls which target is selected from the available targets, so a target will always be chosen.
@@ -154,7 +154,7 @@ Target flags:
 
 #### Animation
 
-The transform in animation is played as soon as the transfomr out animation ends. You can set keyframe actions that allow you to trigger certain events during the transform in animation.
+The transform in animation is played as soon as the transform out animation ends. You can set keyframe actions that allow you to trigger certain events during the transform in animation.
 
 | *Field*        | *Type*        | *Usage* |
 |----------------|---------------|---------|
