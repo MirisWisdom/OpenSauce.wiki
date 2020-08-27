@@ -6,7 +6,7 @@ The OpenSauce unit extension adds functionality that allows for a variety of veh
 * Set up boarding that has the player play an animation, kill the seated unit and take control.
 * Set up an assassination scenario where the player mounts a unit, can melee the mounted unit, but get's kicked off by the mounted unit.
 * Set up an assassination scenario where the player mounts a unit from behind and immediately kills it.
- 
+
 To do this OpenSauce adds a number of complementary features:
 
 * Seat access restrictions
@@ -20,13 +20,13 @@ The seat block's flags has an extra option to enable melee attacks whilst in the
 
 When seated melee is enabled and weapons are not, the unit must have a melee animation setup for the seats unarmed weapon type in it's animation tag. The melee animation must also be a replacement animation.
 
-![Seat Block Flags](images/Doc_Halo1_UnitExtensions/Unit_Seat.jpg)
+![Seat Block Flags](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_UnitExtensions/Unit_Seat.jpg)
 
 ## Seat Extensions
 
 The seat extensions block contains options that can help in certain scenarios.
 
-![Seat Extension](images/Doc_Halo1_UnitExtensions/Unit_SeatExtensions.jpg)
+![Seat Extension](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_UnitExtensions/Unit_SeatExtensions.jpg)
 
 | *Field*     | *Type*      | *Usage*
 | ----------- | ----------- | -------
@@ -49,7 +49,7 @@ Seat extension flags:
 
 The seat access feature adds a number of new criteria that you can use to control when a seat can be entered.
 
-![Seat Extension](images/Doc_Halo1_UnitExtensions/Unit_SeatAccess.jpg)
+![Seat Extension](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_UnitExtensions/Unit_SeatAccess.jpg)
 
 | *Field*                     | *Type*        | *Usage*
 | --------------------------- | ------------- | -------
@@ -80,7 +80,7 @@ The seat boarding system allows you to set up scenarios where a unit in a seat c
 
 The boarding state is triggered on the unit in the boarding seat when the boarding criteria have been met. If the boarding type is set to immediate then the boarding state will begin as soon as the unit has finished entering the seat. If set to delayed the unit will stay in the seat until the criteria are met. The boarding state plays the "boarding" animation on the seated unit, which is set up in the unit's animation tag.
 
-![Seat Extension](images/Doc_Halo1_UnitExtensions/Unit_SeatBoarding.jpg)
+![Seat Extension](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_UnitExtensions/Unit_SeatBoarding.jpg)
 
 | *Field*               | *Type*        | *Usage*
 | --------------------- | ------------- | -------
@@ -94,7 +94,7 @@ The boarding state is triggered on the unit in the boarding seat when the boardi
 Delay flags:
 
 | *Flag*                | *Usage*
-| --------------------- | - 
+| --------------------- | -
 | empty target seat     | When set, the boarding state will start once the target seat is empty.
 | unit shield threshold | When set, the boarding state will start once the target unit's shield is below the specified threshold.
 | unit health threshold | When set, the boarding state will start once the target unit's health is below the specified threshold.
@@ -126,7 +126,7 @@ The seat damage feature allows you redirect melee damage to a seated unit, the m
 
 If a region name is set then melee damage will be targeted at the mounted unit's region until it's destroyed. Once destroyed damage will be applied to the mounted or seated unit as intended.
 
-![Seat Damage](images/Doc_Halo1_UnitExtensions/Unit_SeatDamage.jpg)
+![Seat Damage](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_UnitExtensions/Unit_SeatDamage.jpg)
 
 | *Field*                 | *Type*        | *Usage*
 | ----------------------- | ------------- | -------
@@ -145,7 +145,7 @@ If a region name is set then melee damage will be targeted at the mounted unit's
 
 OpenSauce adds a new unit state called the mounted state which is triggered when a seat that has the "trigger mounted state" flag checked is entered. The mounted state will play the "mounted" animation which is set up in the units animation tag. The mounted animation should be a looping animation.
 
-![Mounted State](images/Doc_Halo1_UnitExtensions/Unit_MountedState.jpg)
+![Mounted State](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_UnitExtensions/Unit_MountedState.jpg)
 
 | *Field*                       | *Type*      | *Usage*
 | ----------------------------- | ----------- | -------

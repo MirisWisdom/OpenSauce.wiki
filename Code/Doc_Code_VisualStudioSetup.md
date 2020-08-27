@@ -25,4 +25,4 @@ In the end, beauty is in the eye of the beholder. Myself, I like darker colors a
 
 Anyway, to get an idea of how I see the OS code here is an example screen capture from my setup:
 
-![Kornman's VS color's](images/Doc_Code_VisualStudioSetup/kornman_vsview.png)
+![Kornman's VS color's](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Code/images/Doc_Code_VisualStudioSetup/kornman_vsview.png)
