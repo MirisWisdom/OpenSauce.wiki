@@ -12,7 +12,7 @@ To follow this tutorial you will need:
 
 ## What are directional lightmaps
 
-Directional lightmaps (or Radiosity Normal Maps) are a technique developed by Valve for the source engine, which allows a static lighting setup to use normal maps.
+Directional lightmaps (or Radiosity Normal Maps) are a technique developed by Valve for the source engine which allows a static lighting setup to use normal maps.
 
 In Halo, the lightmaps you are used to contain lighting data that is accumulated using the surface normal of the BSP, and because the lightmap only contains data from a single direction normal maps cannot be applied.
 
@@ -24,7 +24,7 @@ To create these lightmaps you will need to use an external lighting method using
 
 ## Exporting your models
 
-In OpenSauce 4.0.0 onward OpenSauceIDE contains a new model extraction tool which export's your models to the COLLADA format.
+In OpenSauce 4.0.0 onward, OpenSauceIDE contains a new model extraction tool which exports your models to the COLLADA format.
 
 First we need to export our BSP.
 
@@ -38,7 +38,7 @@ First we need to export our BSP.
 8. Set the lightmap multiplier to the size you want you lightmaps to be multiplied by (or leave it at 1).
 9. Select Add Job and choose the BSP to export.
 
-NOTE: The model exporter does *NOT* export bitmaps, you will need to export those yourself using [another program](http://h2v.halomaps.org/index.cfm?pg=3&fid=2148).
+NOTE: The model exporter does *NOT* export bitmaps. You will need to export those yourself using [another program](https://opencarnage.net/index.php?/topic/7877-mozz-editing-kit-mek/).
 
 ![Comparison](images/Doc_Halo1_DirectionalLightmaps/ModelExtractor_BSP.jpg)
 

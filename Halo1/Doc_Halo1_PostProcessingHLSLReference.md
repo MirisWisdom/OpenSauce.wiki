@@ -48,32 +48,32 @@ For instance to get the far clip distance you could use the following:
 
 Basic semantics:
 
-*Semantic* | *Type* | *Usage*
-- | - | -
-`ORTHOWORLDVIEWPROJECTION` | `matrix` | The projection matrix used to transform the post processing quads vertices into screen space.
-`SCENESIZE` | `float2` | The current dimensions of the screen.
-`HUDSCALE` | `float2` | The current X and Y scale factors of the HUD.
-`PIXELSIZE` | `float2` | The current size of a single pixel in screen space.
-`NEARCLIPDISTANCE` | `float` | The near clipping distance of the render frustum.
-`FARCLIPDISTANCE` | `float` | The far clipping distance of the render frustum.
-`TEXSCENE` | `texture` | A texture containing the scene prior to the current effect being applied.
-`TEXSOURCE` | `texture` | A texture containing the scene prior to the current pass. If this is the first pass, this contains the same texture as `TEXSCENE`.
-`TEXBUFFER` | `texture` | A texture containing the secondary buffer prior to the current pass. If this is the first pass, this textures contents are undetermined.
+| *Semantic*                  | *Type*    | *Usage*
+| --------------------------- | --------- | -------
+| `ORTHOWORLDVIEWPROJECTION`  | `matrix`  | The projection matrix used to transform the post processing quads vertices into screen space.
+| `SCENESIZE`                 | `float2`  | The current dimensions of the screen.
+| `HUDSCALE`                  | `float2`  | The current X and Y scale factors of the HUD.
+| `PIXELSIZE`                 | `float2`  | The current size of a single pixel in screen space.
+| `NEARCLIPDISTANCE`          | `float`   | The near clipping distance of the render frustum.
+| `FARCLIPDISTANCE`           | `float`   | The far clipping distance of the render frustum.
+| `TEXSCENE`                  | `texture` | A texture containing the scene prior to the current effect being applied.
+| `TEXSOURCE`                 | `texture` | A texture containing the scene prior to the current pass. If this is the first pass, this contains the same texture as `TEXSCENE`.
+| `TEXBUFFER`                 | `texture` | A texture containing the secondary buffer prior to the current pass. If this is the first pass, this textures contents are undetermined.
 
 External system semantics:
 
 As the external system has no tag data to define variables that are controlled by the engine, semantics are used instead.
 
-*Semantic* | *Type* | *Usage*
-- | - | -
-`VARTEXTURE_1-4` | `texture` | Declares a texture variable that will have an externally loaded bitmap assigned to it.
-`VARBOOL_1-16` | `bool` | Declares that this boolean will be set dynamically by the engine.
-`VARINT_1-16` | `int` | Declares that this integer will be set dynamically by the engine.
-`VARCOLOR_1-16` | `float4` | Declares that this float4 will be set dynamically by the engine.
-`VARFLOAT_1-16` | `float` | Declares that this float will be set dynamically by the engine.
-`VARFLOAT2_1-16` | `float2` | Declares that this float2 will be set dynamically by the engine.
-`VARFLOAT3_1-16` | `float3` | Declares that this float3 will be set dynamically by the engine.
-`VARFLOAT4_1-16` | `float4` | Declares that this float4 will be set dynamically by the engine.
+| *Semantic*        | *Type*    | *Usage*
+| ----------------- | --------- | -------
+| `VARTEXTURE_1-4`  | `texture` | Declares a texture variable that will have an externally loaded bitmap assigned to it.
+| `VARBOOL_1-16`    | `bool`    | Declares that this boolean will be set dynamically by the engine.
+| `VARINT_1-16`     | `int`     | Declares that this integer will be set dynamically by the engine.
+| `VARCOLOR_1-16`   | `float4`  | Declares that this float4 will be set dynamically by the engine.
+| `VARFLOAT_1-16`   | `float`   | Declares that this float will be set dynamically by the engine.
+| `VARFLOAT2_1-16`  | `float2`  | Declares that this float2 will be set dynamically by the engine.
+| `VARFLOAT3_1-16`  | `float3`  | Declares that this float3 will be set dynamically by the engine.
+| `VARFLOAT4_1-16`  | `float4`  | Declares that this float4 will be set dynamically by the engine.
 
 ## Annotations ##
 
@@ -121,20 +121,20 @@ For example:
 
 Available annotations:
 
-*Semantic* | *Target* | *Type* | *Usage*
-- | - | - | -
-`shader_model_mask` | technique | int | Controls which shader models this shader will be used with.
-`clear_target` | pass | bool | Defines whether to clear the target surface before a pass is rendered.
-`copy_scene_to_target` | pass | bool | Defines whether to duplicate the scene texture onto the target surface.
-`render_chain` | pass | int | Defines which render chain to draw to.
-`clear_buffer_texture` | pass | bool | Defines whether the buffer source should be cleared before the pass is rendered.
+| *Semantic*              | *Target*  | *Type*  | *Usage*
+| ----------------------- | --------- | ------- | -------
+| `shader_model_mask`     | technique | int     | Controls which shader models this shader will be used with.
+| `clear_target`          | pass      | bool    | Defines whether to clear the target surface before a pass is rendered.
+| `copy_scene_to_target`  | pass      | bool    | Defines whether to duplicate the scene texture onto the target surface.
+| `render_chain`          | pass      | int     | Defines which render chain to draw to.
+| `clear_buffer_texture`  | pass      | bool    | Defines whether the buffer source should be cleared before the pass is rendered.
 
 Available render chain values:
 
-*Value* | *Usage*
-- | -
-0 | Main render chain.
-1 | Secondary buffer chain.
+| *Value* | *Usage*
+| ------- | -------
+| 0       | Main render chain.
+| 1       | Secondary buffer chain.
 
 ### Variable Annotations
 
@@ -164,87 +164,87 @@ Note that variable annotations are not used when compiling your postprocess tags
 External system annotations:
 To mirror the variable tag blocks of the postprocess tag, the following annotations are used.
 
-*Annotation* | *Target* | *Type* | *Usage*
-- | - | - | -
-`texture_location` | variable | string | Textures only. Contains a path to the bitmap to be loaded into this variable. The path is relative to the user defined texture directory.
-`value_lower_bound` | variable | varies | Sets the lowest value for this variable when animated. Type is the same as the variable it is attached to. Ignored by booleans.
-`value_upper_bound` | variable | varies | Sets the highest value for this variable when animated. Type is the same as the variable it is attached to.
-`runtime_value_override` | variable | int | Indicates the value this variable should be set to from the engine.
-`runtime_value_invert` | variable | bool | Used with bools only, defines whether to invert the runtime value.
-`animation_function` | variable | int | Integer value to define which animation function to use.
-`animation_flags` | variable | int | Controls the output of the animation function. These are flags so should be bitwise OR'd together.
-`animation_duration` | variable | float | The time it takes for a single cycle of the animation function.
-`animation_rate` | variable | float | How often the variable is updated.
+| *Annotation*              | *Target* | *Type* | *Usage*
+| ------------------------- | -------- | ------ | -------
+| `texture_location`        | variable | string | Textures only. Contains a path to the bitmap to be loaded into this variable. The path is relative to the user defined texture directory.
+| `value_lower_bound`       | variable | varies | Sets the lowest value for this variable when animated. Type is the same as the variable it is attached to. Ignored by booleans.
+| `value_upper_bound`       | variable | varies | Sets the highest value for this variable when animated. Type is the same as the variable it is attached to.
+| `runtime_value_override`  | variable | int    | Indicates the value this variable should be set to from the engine.
+| `runtime_value_invert`    | variable | bool   | Used with bools only, defines whether to invert the runtime value.
+| `animation_function`      | variable | int    | Integer value to define which animation function to use.
+| `animation_flags`         | variable | int    | Controls the output of the animation function. These are flags so should be bitwise OR'd together.
+| `animation_duration`      | variable | float  | The time it takes for a single cycle of the animation function.
+| `animation_rate`          | variable | float  | How often the variable is updated.
 
 Bool overrides:
 
-*Index* | *Value*
-- | -
-0 | None
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
 
 Integer overrides:
 
-*Index* | *Value*
-- | -
-0 | None
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
 
 Float overrides:
 
-*Index* | *Value*
-- | -
-0 | None
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
 
 Float2 overrides:
 
-*Index* | *Value*
-- | -
-0 | None
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
 
 Float3 overrides:
 
-*Index* | *Value*
-- | -
-0 | None
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
 
 Float4 overrides:
 
-*Index* | *Value*
-- | -
-0 | None
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
 
 Color overrides:
 
-*Index* | *Value*
-- | -
-0 | None
-1 | Player team color
+| *Index* | *Value*
+| ------- | -------
+| 0       | None
+| 1       | Player team color
 
 Animation function values:
 
-*Index* | *Function*
-- | -
-0 | One
-1 | Zero
-2 | Cosine
-3 | Cosine Variable
-4 | Diagonal Wave
-5 | Diagonal Wave Variable
-6 | Slide
-7 | Slide Variable
-8 | Noise
-9 | Jitter
-10 | Wander
-11 | Spark
+| *Index* | *Function*
+| ------- | ----------
+| 0       | One
+| 1       | Zero
+| 2       | Cosine
+| 3       | Cosine Variable
+| 4       | Diagonal Wave
+| 5       | Diagonal Wave Variable
+| 6       | Slide
+| 7       | Slide Variable
+| 8       | Noise
+| 9       | Jitter
+| 10      | Wander
+| 11      | Spark
 
 Animation Flags:
 
 These are flags so should be bitwise OR'd together.
 
-*Value* | *Flag* | *Usage*
-- | - | -
-1 | Inverted | Essentially swaps upper and lower bounds.
-2 | Multichannel Noise | When the noise function is used, uses a different noise value for each channel.
-4 | Ignore Alpha | Prevents the animation from changing the alpha channel. The upper bounds alpha channel is always used.
+| *Value* | *Flag*              | *Usage*
+| ------- | ------------------- | -------
+| 1       | Inverted            | Essentially swaps upper and lower bounds.
+| 2       | Multichannel Noise  | When the noise function is used, uses a different noise value for each channel.
+| 4       | Ignore Alpha        | Prevents the animation from changing the alpha channel. The upper bounds alpha channel is always used.
 
 ### #defines
 
@@ -272,27 +272,27 @@ Another extension to Halo's render engine is the creation of a GBuffer (Geometry
 
 GBuffer defines:
 
-*Buffer* | *Define*
-- | -
-Depth | `GBUFFER_USE_DEPTH`
-Velocity | `GBUFFER_USE_VELOCITY`
-Normals | `GBUFFER_USE_NORMALS`
-Index | `GBUFFER_USE_INDEX`
+| *Buffer*  | *Define*
+| --------- | --------
+| Depth     | `GBUFFER_USE_DEPTH`
+| Velocity  | `GBUFFER_USE_VELOCITY`
+| Normals   | `GBUFFER_USE_NORMALS`
+| Index     | `GBUFFER_USE_INDEX`
 
 GBuffer HLSL functions:
 
-*Function* | *Buffer* | *Usage*
-- | - | -
-`float GetDepth(float2 Tex)` | Depth | Returns the linear depth of a pixel between 0.0 and 1.0
-`float2 GetVelocity(float2 Tex)` | Velocity | Returns the velocity at a specific pixel
-`float3 GetNormals(float2 Tex)` | Normals | Returns the normals of a specific pixel
-`int2 GetIndex(float2 Tex)` | Index | Returns the contents of the Index buffer in an int2
-`int GetType(in int2 Index)` | Index | Extracts mesh type information from a sample of the Index buffer
-`int GetTeam(in int2 Index)` | Index | Extracts team type information from a sample of the Index buffer
-`int GetIsEnemy(in int2 Index)` | Index | Extracts whether a unit is dead from a sample of the Index buffer
-`int GetIsDead(in float2 Index)` | Index | Extracts whether a unit is an enemy from a sample of the Index buffer
+| *Function*                        | *Buffer*  | *Usage*
+| --------------------------------- | --------- | -------
+| `float GetDepth(float2 Tex)`      | Depth     | Returns the linear depth of a pixel between 0.0 and 1.0
+| `float2 GetVelocity(float2 Tex)`  | Velocity  | Returns the velocity at a specific pixel
+| `float3 GetNormals(float2 Tex)`   | Normals   | Returns the normals of a specific pixel
+| `int2 GetIndex(float2 Tex)`       | Index     | Returns the contents of the Index buffer in an int2
+| `int GetType(in int2 Index)`      | Index     | Extracts mesh type information from a sample of the Index buffer
+| `int GetTeam(in int2 Index)`      | Index     | Extracts team type information from a sample of the Index buffer
+| `int GetIsEnemy(in int2 Index)`   | Index     | Extracts whether a unit is dead from a sample of the Index buffer
+| `int GetIsDead(in float2 Index)`  | Index     | Extracts whether a unit is an enemy from a sample of the Index buffer
 
-To use the Gbuffer textures you must use the defines at the very top of your shader file, for example:
+To use the Gbuffer textures you must use the defines at the very top of your shader file. For example:
 
 ```
 #!cpp
@@ -301,4 +301,4 @@ To use the Gbuffer textures you must use the defines at the very top of your sha
 	#include "includes\gbuffer_functions.fx"
 ```
 
-To extract the required information from the index buffer use `GetIndex` to get the raw packed data, then pass the returned value to one of the other functions to get the specific data you require.
+To extract the required information from the index buffer, use `GetIndex` to get the raw packed data. Then pass the returned value to one of the other functions to get the specific data you require.

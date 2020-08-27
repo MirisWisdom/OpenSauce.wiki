@@ -63,37 +63,37 @@ The `Halo1_CE_MapServer.sql` file defines the SQL map database that will be used
 
 _map_list_
 
-*Field* | *Type* | *Description*
-- | - | -
-`file_id` | int | Auto incrementing index for the map entries
-`map_name` | string | The maps name without its extension
-`map_compression_stage` | int | Enum stating where the map processing got to in the event of a failure
-`map_compression_type` | int | Enums stating what compression was used on the map
-`map_md5` | string | The MD5 checksum of the map
-`map_uncompressed_size` | string | The size of the map before being compressed
-`map_compressed_size` | string | The size of the map after being compressed
-`map_parts_path` | string | URL to the maps parts, relative to the root URL
-`map_part_count` | int | The number of parts the map has
+| *Field*                 | *Type*  | *Description*
+| ----------------------- | ------- | -------------
+| `file_id`               | int     | Auto incrementing index for the map entries
+| `map_name`              | string  | The maps name without its extension
+| `map_compression_stage` | int     | Enum stating where the map processing got to in the event of a failure
+| `map_compression_type`  | int     | Enums stating what compression was used on the map
+| `map_md5`               | string  | The MD5 checksum of the map
+| `map_uncompressed_size` | string  | The size of the map before being compressed
+| `map_compressed_size`   | string  | The size of the map after being compressed
+| `map_parts_path`        | string  | URL to the maps parts, relative to the root URL
+| `map_part_count`        | int     | The number of parts the map has
 
 _map_part_list_
 
-*Field* | *Type* | *Description*
-- | - | -
-`map_file_id` | int | ID of the map this part is associated with
-`part_id` | int | The parts index within the maps parts
-`part_name` | string | Name of the part including its extension
-`part_md5` | string | The parts MD5 checksum
-`part_size` | string | The size of the part
+| *Field*       | *Type*  | *Description*
+| ------------- | ------- | -------------
+| `map_file_id` | int     | ID of the map this part is associated with
+| `part_id`     | int     | The parts index within the maps parts
+| `part_name`   | string  | Name of the part including its extension
+| `part_md5`    | string  | The parts MD5 checksum
+| `part_size`   | string  | The size of the part
 
 _map_server_users_
 
-*Field* | *Type* | *Description*
-- | - | -
-`index` | int | Auto incrementing user index
-`username` | string | The accounts username
-`password_hash` | string | A hash of the accounts password
-`user_control_permissions` | int | Bitmask defining what controls this account has over the user database
-`map_database_permissions` | int | Bitmask defining what controls this account has over the map database
+| *Field*                     | *Type*  | *Description*
+| --------------------------- | ------- | -------------
+| `index`                     | int     | Auto incrementing user index
+| `username`                  | string  | The accounts username
+| `password_hash`             | string  | A hash of the accounts password
+| `user_control_permissions`  | int     | Bitmask defining what controls this account has over the user database
+| `map_database_permissions`  | int     | Bitmask defining what controls this account has over the map database
 
 #### Config
 
@@ -101,23 +101,23 @@ You need to copy the `config.ini` file to somewhere on the web host that CANNOT 
 
 _map_database_
 
-*Parameter* | *Usage*
-- | -
-`username_readonly` | The username of the readonly MySQL account to use when reading from the map database
-`password_readonly` | The password for the readonly MySQL account
-`username` | The username of the MySQL account to use when reading from and writing to the map database
-`password` | The password for the MySQL account
-`data_source_name` | The MySQL database location and name, e.g. `mysql:host=localhost;dbname=Halo1_CE_MapServer`
+| *Parameter*         | *Usage*
+| ------------------- | -------
+| `username_readonly` | The username of the readonly MySQL account to use when reading from the map database
+| `password_readonly` | The password for the readonly MySQL account
+| `username`          | The username of the MySQL account to use when reading from and writing to the map database
+| `password`          | The password for the MySQL account
+| `data_source_name`  | The MySQL database location and name, e.g. `mysql:host=localhost;dbname=Halo1_CE_MapServer`
 
 _map_server_
 
-*Parameter* | *Usage*
-- | -
-`map_dir` | The absolute directory on the server that maps/definitions are saved to before being processed
-`map_compressed_dir` | Location to use as an intermediate directory when compressing maps
-`map_parts_path` | The folder to save map parts to
-`bandwidth_cap_soft` | The daily bandwidth limit at which point maps stop being served
-`bandwidth_cap_hard` | The daily bandwidth limit at which all data stops being served
+| *Parameter*           | *Usage*
+| --------------------- | -------
+| `map_dir`             | The absolute directory on the server that maps/definitions are saved to before being processed
+| `map_compressed_dir`  | Location to use as an intermediate directory when compressing maps
+| `map_parts_path`      | The folder to save map parts to
+| `bandwidth_cap_soft`  | The daily bandwidth limit at which point maps stop being served
+| `bandwidth_cap_hard`  | The daily bandwidth limit at which all data stops being served
 
 The two bandwidth cap values control the daily bandwidth limit for your server. The persistent data for this is saved to the state.ini file defined by you in `server_state.php`.
 
@@ -236,4 +236,4 @@ We will test your server to check the map downloads are working correctly and th
 
 NOTE: We reserve the right to remove your server from the pool at any time, though we would try to let you know if we do.
 
-You will be free to add maps to your server without informing us, however we may request that you stop serving certain maps if there is a version conflict with other servers.
+You will be free to add maps to your server without informing us. However, we may request that you stop serving certain maps if there is a version conflict with other servers.
