@@ -44,7 +44,7 @@ At the end of the day, CheApe isn't a real viable solution for providing develop
 
 The name "CheApe" is based on the logo used by Guerilla. They used a Planet-of-the-Apes-style logo of Che Guevara. Hence, the 'Che' and 'Ape', as CheApe was originally suppose to be an extension for Guerilla only.
 
-![Guerilla](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Code/images/Doc_Code_History/guerilla.jpg)
+![Guerilla](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Code/images/Doc_Code_History/guerilla.jpg)
 
 ## Halo1_CE (Yelo) Codebase
 

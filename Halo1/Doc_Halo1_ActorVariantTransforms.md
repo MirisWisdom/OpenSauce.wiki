@@ -74,7 +74,7 @@ The transform\_out tag can specify a list of unit types that can cause the trans
 
 The transform out animation is played once the transform criteria are met. You can set keyframe actions that allow you to trigger certain events during the transform out animation.
 
-![Animation](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Animation.jpg)
+![Animation](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Animation.jpg)
 
 | *Field*        | *Type*        | *Usage* |
 |----------------|---------------|---------|
@@ -91,7 +91,7 @@ Attachments listed here are added to the actor during it's transform out animati
 
 When the destination marker count is greater than 1, the system will append an index to the end of the destination marker name when looking for a marker to attach to. I.e. marker0, marker1 and so on. If a marker does not exist on the target unit, the object will not be attached.
 
-![Attachments Block](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Attachments.jpg)
+![Attachments Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Attachments.jpg)
 
 | *Field* | *Type*     | *Usage* |
 |---------|------------|---------|
@@ -117,7 +117,7 @@ The transform in tag defines the possible actors to transform into.
 
 The target block sets up the actor variant to create, the state of the created actor and the animation to play.
 
-![Targets Block](https://github.com/yumiris/OpenSauce/tree/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformIn_Targets.jpg)
+![Targets Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformIn_Targets.jpg)
 
 | *Field*                  | *Type*        | *Usage* |
 |--------------------------|---------------|---------|
