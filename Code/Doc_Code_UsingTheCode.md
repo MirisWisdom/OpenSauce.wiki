@@ -19,7 +19,7 @@ set INCLUDE=C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\INCLUDE;C:\Pr
 ```
 
 
-You can download a [prebuilt copy](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download) of boost to get started faster. (Note: You'll want the 32bit version!)
+You can download a [prebuilt copy](https://www.boost.org/users/download/) of boost to get started faster. (Note: You'll want the 32bit version!)
 
 Once you've installed boost, open a command prompt in your `boost_1_55_0` directory and run:
 
