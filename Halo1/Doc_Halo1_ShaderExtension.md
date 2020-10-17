@@ -147,7 +147,7 @@ Effect depth fading allows you to soften the edges of your effects when close to
 | depth fade distance   | real    | The fade out start distance when close to an opaque surface.
 | camera fade distance  | real    | The fade out start distance when close to the camera.
 
-In-game example:
+In-game, off-on comparison:
 ![http://forum.halomaps.org/index.cfm?page=topic&topicID=47823&start=387](https://i.imgur.com/nG48zF3.jpg)
 From: [http://forum.halomaps.org/index.cfm?page=topic&topicID=47823&start=387](http://forum.halomaps.org/index.cfm?page=topic&topicID=47823&start=387)
 [ImageBackup](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Effect_DepthFade_InGame.jpg)
