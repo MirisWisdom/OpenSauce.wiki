@@ -45,7 +45,7 @@ Some projects require 'vld.h' from Visual Leak Detector which we use to see if w
 
 LowLevel can optionally build some additional code if you have a copy of the XDK. You will need to remove the `LOWLEVEL_NO_X360` define from the project config to even begin to enable this code. If you have the XDK, I assume you aren't just some script kiddie and can handle some of the other small compiler hurdles that will follow
 
-BlamLib references the [SlimDX SDK](http://slimdx.org/), a .NET wrapper for DirectX.
+BlamLib references the [SlimDX SDK](https://github.com/SlimDX/slimdx), a .NET wrapper for DirectX.
 
 ### OpenSauce PC and HEK
 
