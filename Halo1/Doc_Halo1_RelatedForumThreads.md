@@ -13,7 +13,7 @@ There have been multiple threads posted (mainly on modacity.net) which provide s
 
 ## OpenSauce : Halo1_CE
 
-Newest updates are posted to the [Halomods thread](http://www.halomods.com/ips/index.php?/topic/6-open-sauce-halo-custom-edition/). However, there are some historic threads (don't depend on them for any useful info relating to new builds):
+Newest updates are posted to the [Halomods thread](https://web.archive.org/web/20150509020833/http://www.halomods.com/ips/index.php?/topic/6-open-sauce-halo-custom-edition/). However, there are some historic threads (don't depend on them for any useful info relating to new builds):
 
 * [Ideas Thread](http://www.modacity.net/forums/showthread.php?16108)
 * [Update (2008-07-07)](http://www.modacity.net/forums/showthread.php?10685)
