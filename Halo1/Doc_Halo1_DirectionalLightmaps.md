@@ -8,7 +8,7 @@ To follow this tutorial you will need:
 * The Halo Editing Kit installed
 * OpenSauce 4.0.0 installed with the OS HEK and OpenSauceIDE features included
 * 3ds MAX
-* [OpenCOLLADA for 3ds MAX](https://github.com/KhronosGroup/OpenCOLLADA/wiki/OpenCOLLADA-Tools)
+* [OpenCOLLADA for 3ds MAX](https://github.com/RemiArnaud/OpenCOLLADA/releases)
 
 ## What are directional lightmaps
 
