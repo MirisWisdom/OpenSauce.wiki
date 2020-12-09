@@ -51,7 +51,7 @@ BlamLib references the [SlimDX SDK](https://github.com/SlimDX/slimdx), a .NET wr
 
 Halo PC uses GameSpy for its multiplayer framework. GameSpy's OpenSDK also has some useful HTTP libraries, which we use in Halo1\_CE.
 
-If you **do not** have the Open SDK (it was free, but you'll need to source it elsewhere now), open up the project's `Common/Precompile.hpp` and search for the `YELO_USE_GAMESPY_OPEN` define and comment it out. You'll also need to remove the SDK's file references in the vcproj. In VS's Solution Explorer, these files can be found under Halo1->Halo1_CE->Common->Shared->GameSpy.
+If you **do not** have the Open SDK (it was free, but you'll need to source it [elsewhere](https://github.com/yumiris/OpenSauce/tree/dependencies/GameSpyOpen)  now), open up the project's `Common/Precompile.hpp` and search for the `YELO_USE_GAMESPY_OPEN` define and comment it out. You'll also need to remove the SDK's file references in the vcproj. In VS's Solution Explorer, these files can be found under Halo1->Halo1_CE->Common->Shared->GameSpy.
 
 If you **do** have the SDK, apply the bug fix for `ghttpProcess.c` that is documented in the same `Precompile.hpp` mentioned above.
 
