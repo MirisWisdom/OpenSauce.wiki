@@ -57,6 +57,9 @@ If you **do** have the SDK, apply the bug fix for `ghttpProcess.c` that is docum
 
 In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. We use `stdcall` conventions where OpenSDK uses (or assumes) `cdecl`. Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `cdecl`.
 
+**2020 NOTE**: The /dependencies/GameSpyOpen branch has the above fixes already applied. To use it when building OpenSauce, check out the branch, copy the repo folder, and rename the folder to something short such as "gso" so you have one folder for OpenSauce and another for GameSpyOpen.
+Eventually, its git data will be cleaned up so it's completely separated from OpenSauce's development history (meaning fewer objects to sync)!
+
 ### OpenSauce Xenon
 
 Chances are high that all code found in the Xenon part of the codebase references the XDK. You'll need that to compile the projects.
