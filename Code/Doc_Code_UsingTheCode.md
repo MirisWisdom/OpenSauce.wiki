@@ -37,9 +37,9 @@ Be sure to delete the files in `/bin.v2/libs/` and `/stage/libs/` prior to build
 
 OS defines `NOMINMAX`, so the shitty min/max macros won't be defined, allowing code to use std::min/max. If you need to use macro variants, use VC++'s `\_\_min`/`\_\_max` macros.
 
-**2020 NOTE**: You can install boost to a custom location and redirect lookups of the Program Files location to the new location using Symbolic and/or Junction links. This can be done via either Windows' MKLINK command line utility or with an MKLINK frontend. I recommend [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/) for ease of use. 
-
 Some projects require 'vld.h' from Visual Leak Detector which we use to see if we are leaking memory at runtime. You can get [Visual Leak Detector from here](https://archive.codeplex.com/?p=vld)
+
+**2020 NOTE**: You can install Boost and Visual Leak Detector to a custom location and redirect lookups of the Program Files locations to the new location using Symbolic and/or Junction links. This can be done via either Windows' MKLINK command line utility or with an MKLINK frontend. I recommend [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/) for ease of use. 
 
 ## Specific Requirements
 
