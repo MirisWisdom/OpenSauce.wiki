@@ -37,7 +37,7 @@ Be sure to delete the files in `/bin.v2/libs/` and `/stage/libs/` prior to build
 
 OS defines `NOMINMAX`, so the shitty min/max macros won't be defined, allowing code to use std::min/max. If you need to use macro variants, use VC++'s `\_\_min`/`\_\_max` macros.
 
-Some projects require 'vld.h' from Visual Leak Detector which we use to see if we are leaking memory at runtime. You can get [Visual Leak Detector from here](https://vld.codeplex.com/)
+Some projects require 'vld.h' from Visual Leak Detector which we use to see if we are leaking memory at runtime. You can get [Visual Leak Detector from here](https://archive.codeplex.com/?p=vld)
 
 ## Specific Requirements
 
