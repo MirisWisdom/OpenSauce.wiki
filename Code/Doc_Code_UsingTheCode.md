@@ -4,43 +4,41 @@ This wiki entry should give you the run down of how the code is configured and w
 
 If you already have a clone of the codebase, you can run the [PrereqChecks.bat](https://github.com/yumiris/OpenSauce/blob/master/bin/_scripts/PrereqChecks.bat) script to verify your machine is ready for working with the code. There are _some_ libraries it can't check for, however (refer to the bat source for more).
 
+
 ## Base Requirements
 
-For starters, the only supported IDE is Visual Studio 2013 (and the compilers found in it).
+1. For starters, the only supported IDE is Visual Studio 2013 (and the compilers found in it). If you choose to use a newer Visual Studio release, you will need to download Visual Studio 2013 for the v120_xp compiler toolchain.
+2. Next, you'll need the June 2010 version of the [DirectX SDK](http://www.microsoft.com/en-gb/download/details.aspx?id=6812).
+3. Finally, you'll need the [C++ Boost](http://www.boost.org/) libraries. At the time of writing, we're using version 1.55. The project will look for boost under `C:\Program Files (x86)\boost\boost_1_55_0`, and you will need to have compiled all of boost for Visual C++ 12, with the default function call type set to `stdcall`:
 
-Next, you'll need the June 2010 version of the [DirectX SDK](http://www.microsoft.com/en-gb/download/details.aspx?id=6812).
-
-Finally, you'll need the [C++ Boost](http://www.boost.org/) libraries. At the time of writing, we're using version 1.55. The project will look for boost under `C:\Program Files (x86)\boost\boost_1_55_0`, and you will need to have compiled all of boost for Visual C++ 12, with the default function call type set to `stdcall`:
-
-When compiling boost from source on Windows 8.1, [you may need](http://stackoverflow.com/questions/21878267/how-to-build-boost-1-55-with-visual-studio-2013) to set your include directories differently. 
-
-```
+#### C++ Boost
+When compiling Boost from source on Windows 8.1 or 10, [you may need](http://stackoverflow.com/questions/21878267/how-to-build-boost-1-55-with-visual-studio-2013) to set your include directories differently. The following is an example using Visual Studio 2013 and Windows 8.1.
+```VBScript
 set INCLUDE=C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\INCLUDE;C:\Program Files (x86)\Windows Kits\8.1\include\shared;C:\Program Files (x86)\Windows Kits\8.1\include\um;C:\Program Files (x86)\Windows Kits\8.1\include\winrt
 ```
 
-
-You can download a [prebuilt copy](https://www.boost.org/users/download/) of boost to get started faster. (Note: You'll want the 32bit version!)
+Alternatively, you can download a [prebuilt copy](https://www.boost.org/users/download/) of boost to get started faster. You need the 32-bit version.
 
 Once you've installed boost, open a command prompt in your `boost_1_55_0` directory and run:
-
-
-```
+```ps1
 #!sh
-
 bjam.exe toolset=msvc-12.0 cxxflags=/Gz --build-type=complete define=_SCL_SECURE_NO_WARNINGS,BOOST_NO_EXCEPTIONS,BOOST_FILESYSTEM_NO_DEPRECATED
 ```
 
+##### NOTE
+* Not all binary libraries appear to be able to compile with these defines (likely due to `NO_EXCEPTIONS`).
+* Be sure to delete the files in `/bin.v2/libs/` and `/stage/libs/` prior to building so that previous (cached) build objects aren't used.
+* OS defines `NOMINMAX`, so the bad min/max macros won't be defined, allowing code to use std::min/max. If you need to use macro variants, use VC++'s `__min`/`__max` macros.
 
-NOTE: not all binary libraries appear to be able to compile with these defines (likely due to `NO_EXCEPTIONS`).
+#### Visual Leak Detector
+Some projects require 'vld.h' from Visual Leak Detector which we use to see if we are leaking memory at runtime.
+You can get [Visual Leak Detector from here](https://archive.codeplex.com/?p=vld).
 
-Be sure to delete the files in `/bin.v2/libs/` and `/stage/libs/` prior to building so that previous (cached) build objects aren't used.
+#### NOTE
+Alternatively, you can install Boost and Visual Leak Detector to any location and redirect lookups of the default Program Files paths to the new paths by using Symbolic and/or Junction links. 
+This can be done via Windows' MKLINK command line utility or with a third-party GUI application.
+I recommend [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/) for ease of use on Windows. Instead of left-clicking to drag a file/folder, try right-clicking to drag.
 
-OS defines `NOMINMAX`, so the shitty min/max macros won't be defined, allowing code to use std::min/max. If you need to use macro variants, use VC++'s `\_\_min`/`\_\_max` macros.
-
-Some projects require 'vld.h' from Visual Leak Detector which we use to see if we are leaking memory at runtime. You can get [Visual Leak Detector from here](https://archive.codeplex.com/?p=vld)
-
-**2020 NOTE**: You can install Boost and Visual Leak Detector to any location and redirect lookups of the default Program Files paths to the new paths by using Symbolic and/or Junction links. This can be done via either Windows' MKLINK command line utility or with an MKLINK frontend.
-I recommend [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/) for ease of use on Windows.
 
 ## Specific Requirements
 
@@ -61,13 +59,12 @@ Halo PC uses GameSpy for its multiplayer framework. GameSpy's OpenSDK also has s
 
 #### If you **do** have the SDK, apply the bug fix for `ghttpProcess.c` that is documented in the same `Precompile.hpp` mentioned above.
 
-##### In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. 
-We use `__stdcall` conventions where OpenSDK uses (or assumes) `__cdecl`.
-Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `__cdecl`.
+##### In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. We use `__stdcall` conventions where OpenSDK uses (or assumes) `__cdecl`. Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `__cdecl`.
 
 The `/dependencies/GameSpyOpen` branch has the above fixes already applied. 
 To use it when building OpenSauce, clone your local OpenSauce repo to `./external_libraries/GameSpyOpen` (or the old `./opensauce/shared/include/GameSpyOpen`) and checkout `branch:dependencies/GameSpyOpen`.
 Eventually, its git data will be cleaned up so it's completely separated from OpenSauce's development history. Doing so will decrease the amount of synced git objects.
+
 
 ### OpenSauce Xenon
 
