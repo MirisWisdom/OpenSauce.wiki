@@ -53,13 +53,19 @@ BlamLib references the [SlimDX SDK](https://github.com/SlimDX/slimdx), a .NET wr
 
 Halo PC uses GameSpy for its multiplayer framework. GameSpy's OpenSDK also has some useful HTTP libraries, which we use in Halo1\_CE.
 
-If you **do not** have the Open SDK (it was free, but you'll need to source it [elsewhere](https://github.com/yumiris/OpenSauce/tree/dependencies/GameSpyOpen)  now), open up the project's `Common/Precompile.hpp` and search for the `YELO_USE_GAMESPY_OPEN` define and comment it out. You'll also need to remove the SDK's file references in the vcproj. In VS's Solution Explorer, these files can be found under Halo1->Halo1_CE->Common->Shared->GameSpy.
+If you **do not** have the Open SDK (it was free, but you'll need to source it [elsewhere](https://github.com/GameProgressive/UniSpySDK)  now)...
+1. Open up the project's `Common/Precompile.hpp`.
+2. Comment out the `YELO_USE_GAMESPY_OPEN` define.
+3. You'll also need to remove the SDK's file references in the vcproj. In VS's Solution Explorer, these files can be found under Halo1->Halo1_CE->Common->Shared->GameSpy.
 
 If you **do** have the SDK, apply the bug fix for `ghttpProcess.c` that is documented in the same `Precompile.hpp` mentioned above.
 
-In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. We use `stdcall` conventions where OpenSDK uses (or assumes) `cdecl`. Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `cdecl`.
+In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. 
+We use `__stdcall` conventions where OpenSDK uses (or assumes) `__cdecl`.
+Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `__cdecl`.
 
-**2020 NOTE**: The `/dependencies/GameSpyOpen` branch has the above fixes already applied. To use it when building OpenSauce, git-clone your existing Open Sauce folder to `./external_libraries/GameSpyOpen` and checkout `branch:dependencies/GameSpyOpen`.
+**2020 NOTE**: The `/dependencies/GameSpyOpen` branch has the above fixes already applied. 
+To use it when building OpenSauce, clone your local OpenSauce repo to `./external_libraries/GameSpyOpen` (or the old `./opensauce/shared/include/GameSpyOpen) and checkout `branch:dependencies/GameSpyOpen`.
 Eventually, its git data will be cleaned up so it's completely separated from OpenSauce's development history (meaning fewer objects to sync)!
 
 ### OpenSauce Xenon
