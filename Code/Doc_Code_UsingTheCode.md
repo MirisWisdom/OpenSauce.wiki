@@ -66,7 +66,7 @@ We use `__stdcall` conventions where OpenSDK uses (or assumes) `__cdecl`.
 Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `__cdecl`.
 
 The `/dependencies/GameSpyOpen` branch has the above fixes already applied. 
-To use it when building OpenSauce, clone your local OpenSauce repo to `./external_libraries/GameSpyOpen` (or the old `./opensauce/shared/include/GameSpyOpen) and checkout `branch:dependencies/GameSpyOpen`.
+To use it when building OpenSauce, clone your local OpenSauce repo to `./external_libraries/GameSpyOpen` (or the old `./opensauce/shared/include/GameSpyOpen`) and checkout `branch:dependencies/GameSpyOpen`.
 Eventually, its git data will be cleaned up so it's completely separated from OpenSauce's development history. Doing so will decrease the amount of synced git objects.
 
 ### OpenSauce Xenon
