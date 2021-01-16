@@ -39,7 +39,8 @@ OS defines `NOMINMAX`, so the shitty min/max macros won't be defined, allowing c
 
 Some projects require 'vld.h' from Visual Leak Detector which we use to see if we are leaking memory at runtime. You can get [Visual Leak Detector from here](https://archive.codeplex.com/?p=vld)
 
-**2020 NOTE**: You can install Boost and Visual Leak Detector to a custom location and redirect lookups of the Program Files locations to the new location using Symbolic and/or Junction links. This can be done via either Windows' MKLINK command line utility or with an MKLINK frontend. I recommend [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/) for ease of use. 
+**2020 NOTE**: You can install Boost and Visual Leak Detector to any location and redirect lookups of the default Program Files paths to the new paths by using Symbolic and/or Junction links. This can be done via either Windows' MKLINK command line utility or with an MKLINK frontend.
+I recommend [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/) for ease of use on Windows.
 
 ## Specific Requirements
 
@@ -53,20 +54,20 @@ BlamLib references the [SlimDX SDK](https://github.com/SlimDX/slimdx), a .NET wr
 
 Halo PC uses GameSpy for its multiplayer framework. GameSpy's OpenSDK also has some useful HTTP libraries, which we use in Halo1\_CE.
 
-If you **do not** have the Open SDK (it was free, but you'll need to source it [elsewhere](https://github.com/GameProgressive/UniSpySDK)  now)...
+#### If you **do not** have the Open SDK (it was free, but you'll need to source it [elsewhere](https://github.com/GameProgressive/UniSpySDK)  now)...
 1. Open up the project's `Common/Precompile.hpp`.
 2. Comment out the `YELO_USE_GAMESPY_OPEN` define.
 3. You'll also need to remove the SDK's file references in the vcproj. In VS's Solution Explorer, these files can be found under Halo1->Halo1_CE->Common->Shared->GameSpy.
 
-If you **do** have the SDK, apply the bug fix for `ghttpProcess.c` that is documented in the same `Precompile.hpp` mentioned above.
+#### If you **do** have the SDK, apply the bug fix for `ghttpProcess.c` that is documented in the same `Precompile.hpp` mentioned above.
 
-In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. 
+##### In the lastest OpenSDK they have some code that won't compile under OpenSauce's default settings. 
 We use `__stdcall` conventions where OpenSDK uses (or assumes) `__cdecl`.
 Because of this, you'll need to change the signature of `gsiCoreAtExitShutdown` in `gsCore.c` to explicitly be `__cdecl`.
 
-**2020 NOTE**: The `/dependencies/GameSpyOpen` branch has the above fixes already applied. 
+The `/dependencies/GameSpyOpen` branch has the above fixes already applied. 
 To use it when building OpenSauce, clone your local OpenSauce repo to `./external_libraries/GameSpyOpen` (or the old `./opensauce/shared/include/GameSpyOpen) and checkout `branch:dependencies/GameSpyOpen`.
-Eventually, its git data will be cleaned up so it's completely separated from OpenSauce's development history (meaning fewer objects to sync)!
+Eventually, its git data will be cleaned up so it's completely separated from OpenSauce's development history. Doing so will decrease the amount of synced git objects.
 
 ### OpenSauce Xenon
 
