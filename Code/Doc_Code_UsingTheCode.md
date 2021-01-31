@@ -7,7 +7,20 @@ If you already have a clone of the codebase, you can run the [PrereqChecks.bat](
 
 ## Base Requirements
 
-1. For starters, the only supported IDE is Visual Studio 2013 (and the compilers found in it). If you choose to use a newer Visual Studio release, you will need to download Visual Studio 2013 for the v120_xp compiler toolchain.
+1. For starters, the only supported IDE is Visual Studio 2013 (and the compilers found in it). If you choose to use a newer Visual Studio release, you still need to download Visual Studio 2013 for the v120_xp compiler toolchain. Here's some instructions to help you get Visual Studio 2013.
+>   1a. Create an account on https://my.visualstudio.com
+>
+>   1b. Go to https://visualstudio.microsoft.com/downloads/
+>
+>     i. Scroll down to the bottom of the page and look for "Didn't find what you're looking for?"
+>     ii. Click "Older Downloads"
+>     iii. Expand 2013
+>     iv. Click Download (this will redirect to another page)
+>
+>   1c. Look for "Visual Studio Community 2013 with Update 5"
+>
+>     i. Change the "DVD" selector to "EXE"
+>     ii. Click Download
 2. Next, you'll need the June 2010 version of the [DirectX SDK](http://www.microsoft.com/en-gb/download/details.aspx?id=6812).
 3. Finally, you'll need the [C++ Boost](http://www.boost.org/) libraries. At the time of writing, we're using version 1.55. The project will look for boost under `C:\Program Files (x86)\boost\boost_1_55_0`, and you will need to have compiled all of boost for Visual C++ 12, with the default function call type set to `stdcall`:
 
