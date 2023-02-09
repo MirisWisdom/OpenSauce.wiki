@@ -16,7 +16,7 @@ The transform collection contains the transform types you want to include in you
 
 The actor variant transform block defines the transforms that can be used on a particular actor variant type.
 
-![Transforms Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformCollection_Transforms.jpg)
+![Transforms Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformCollection_Transforms.jpg)
 
 | *Field*       | *Type*        | *Usage* |
 |---------------|---------------| --------|
@@ -26,7 +26,7 @@ The actor variant transform block defines the transforms that can be used on a p
 
 The transform block links together the other transform tags.
 
-![Transform Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformCollection_Transform.jpg)
+![Transform Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformCollection_Transform.jpg)
 
 | *Field*                  | *Type*        | *Usage* |
 |--------------------------|---------------|---------|
@@ -47,7 +47,7 @@ NOTE: If the transform out tag does not have the "transform on damage" flag set,
 
 The transform out tag defines the criteria that must be met for an actor to transform. It also defines the animation to play when transforming and the attachments to apply.
 
-![Transform Out](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut.jpg)
+![Transform Out](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut.jpg)
 
 | *Field*            | *Type*               | *Usage* |
 |--------------------|----------------------|---------|
@@ -63,7 +63,7 @@ The transform out tag defines the criteria that must be met for an actor to tran
 
 The transform\_out tag can specify a list of unit types that can cause the transform as part of it's transform criteria. For example, if transforming into a flood should only occur when attacked by an infection form you would add the infection form biped to the instigators list. This only applies if the "transform on damage" flag is set.
 
-![Instigators](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Instigators.jpg)
+![Instigators](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Instigators.jpg)
 
 | *Field*     | *Type*        | *Usage* |
 |-------------|---------------|---------|
@@ -74,7 +74,7 @@ The transform\_out tag can specify a list of unit types that can cause the trans
 
 The transform out animation is played once the transform criteria are met. You can set keyframe actions that allow you to trigger certain events during the transform out animation.
 
-![Animation](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Animation.jpg)
+![Animation](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Animation.jpg)
 
 | *Field*        | *Type*        | *Usage* |
 |----------------|---------------|---------|
@@ -91,7 +91,7 @@ Attachments listed here are added to the actor during it's transform out animati
 
 When the destination marker count is greater than 1, the system will append an index to the end of the destination marker name when looking for a marker to attach to. I.e. marker0, marker1 and so on. If a marker does not exist on the target unit, the object will not be attached.
 
-![Attachments Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Attachments.jpg)
+![Attachments Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformOut_Attachments.jpg)
 
 | *Field* | *Type*     | *Usage* |
 |---------|------------|---------|
@@ -117,7 +117,7 @@ The transform in tag defines the possible actors to transform into.
 
 The target block sets up the actor variant to create, the state of the created actor and the animation to play.
 
-![Targets Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformIn_Targets.jpg)
+![Targets Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ActorVariantTransforms/TransformIn_Targets.jpg)
 
 | *Field*                  | *Type*        | *Usage* |
 |--------------------------|---------------|---------|

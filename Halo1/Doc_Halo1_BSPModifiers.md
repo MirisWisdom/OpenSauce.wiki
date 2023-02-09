@@ -6,7 +6,7 @@ The BSP modifier system allows you to switch between different lightmaps and ski
 
 The base modifier block lets you choose which BSP to modify.
 
-![BSP Modifier Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_BSPModifiers/BSPModifiers.jpg)
+![BSP Modifier Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_BSPModifiers/BSPModifiers.jpg)
 
 | *Field*   | *Type*      | *Usage*
 | --------- | ----------- | -------
@@ -18,7 +18,7 @@ A lightmap set is a group of lightmaps to use on a BSP. If any lightmap set's ar
 
 To change lightmap sets, use the structure_bsp_set_lightmap_set function.
 
-![Lightmap Set Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_BSPModifiers/LightmapSets.jpg)
+![Lightmap Set Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_BSPModifiers/LightmapSets.jpg)
 
 | *Field*         | *Type*        | *Usage*
 | --------------- | ------------- | -------
@@ -34,7 +34,7 @@ A sky set is a groups of sky overrides to apply to a BSP.
 
 To change sky sets, use the structure_bsp_set_sky_set function.
 
-![Sky Set Block](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_BSPModifiers/SkySets.jpg)
+![Sky Set Block](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_BSPModifiers/SkySets.jpg)
 
 | *Field*   | *Type*        | *Usage*
 | --------- | ------------- | -------

@@ -1,8 +1,8 @@
 # Introduction
 
-For those of you who don't know, OpenSauce is an open source project<sup>[1](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup> for the modification of Halo, primarily Halo 1's Custom Edition (the real Halo CE). Our modifications are not just about changing values in the game's level files. The majority of our code is for changing and extending the actual engine's code.
+For those of you who don't know, OpenSauce is an open source project<sup>[1](https://github.com/MirisWisdom/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup> for the modification of Halo, primarily Halo 1's Custom Edition (the real Halo CE). Our modifications are not just about changing values in the game's level files. The majority of our code is for changing and extending the actual engine's code.
 
-The goals of the project when it started off in 2004/05 (back then only known as Project Yelo) were to create a sort of 'Garry's mod' for Halo CE<sup>[2](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup>. A simple tool<sup>[3](https://github.com/yumiris/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup> that allowed you to manipulate objects in-game, plus a few other utilities like switching to third person (the main Halo series is a FPS after all).
+The goals of the project when it started off in 2004/05 (back then only known as Project Yelo) were to create a sort of 'Garry's mod' for Halo CE<sup>[2](https://github.com/MirisWisdom/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup>. A simple tool<sup>[3](https://github.com/MirisWisdom/OpenSauce/wiki/Doc_Code_Postmortem/_edit#footnotes)</sup> that allowed you to manipulate objects in-game, plus a few other utilities like switching to third person (the main Halo series is a FPS after all).
 
 However, the project really started to explode in growth
 

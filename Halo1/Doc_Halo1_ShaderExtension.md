@@ -6,7 +6,7 @@
 
 The specular map allows you to change the colour of the models specular reflection at the pixel level.
 
-![Specular Map](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_SpecularMap.jpg)
+![Specular Map](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_SpecularMap.jpg)
 
 | *Field*                     | *Type*        | *Usage*
 | --------------------------- | ------------- | -------
@@ -27,7 +27,7 @@ Detail normal maps can be used to add further close up details. The alpha channe
 | 85/ 0.333 ===> 170/0.666  | Detail normal 1 to detail normal 2.
 | 255/1.000 ===> 255/1.000  | Detail normal 2 to no detail normals.
 
-![Normal Maps](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_NormalMaps.jpg)
+![Normal Maps](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_NormalMaps.jpg)
 
 | *Field*                     | *Type*        | *Usage*
 | --------------------------- | ------------- | -------
@@ -46,7 +46,7 @@ Detail normal maps can be used to add further close up details. The alpha channe
 
 The specular tint override replaces the matching values in the base tag, since you may want different values to compliment the specular colour map.
 
-![Specular Tint](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_SpecularTint.jpg)
+![Specular Tint](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_SpecularTint.jpg)
 
 | *Field*                   | *Type*            | *Usage*
 | ------------------------- | ----------------- | -------
@@ -59,7 +59,7 @@ The specular tint override replaces the matching values in the base tag, since y
 
 This section only applies when using the shader on BSP.
 
-![Diffuse Lighting](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_DiffuseLighting.jpg)
+![Diffuse Lighting](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_DiffuseLighting.jpg)
 
 | *Field* | *Type*      | *Usage*
 | ------- | ----------- | -------
@@ -69,7 +69,7 @@ This section only applies when using the shader on BSP.
 
 The OS shader model shaders allow you to have specular reflections on your models.
 
-![Specular Lighting](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_SpecularLighting.jpg)
+![Specular Lighting](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Model_SpecularLighting.jpg)
 
 | *Field*                       | *Type*  | *Usage*
 | ----------------------------- | ------- | -------
@@ -84,7 +84,7 @@ OpenSauce adds directional lightmaps to the engine (As used in Valve's source en
 
 Directional lightmaps are created in 3DS Max using the provided lightmap rendering script, or in Maya using it's built in DLM renderer (used to be called Turtle). The [rendered lightmaps](Doc_Halo1_DirectionalLightmaps) are added to the scenario tag as part of the [BSP modifier](Doc_Halo1_BSPModifiers) system.
 
-![Directional Lightmaps](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_DirectionalLightmaps.jpg)
+![Directional Lightmaps](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_DirectionalLightmaps.jpg)
 
 | *Field*     | *Type*      | *Usage*
 | ----------- | ----------- | -------
@@ -99,7 +99,7 @@ With access to directional lightmap data it has been possible to add a type of s
 
 The specular map allows you to change the colour of the specular reflection at the pixel level.
 
-![Specular Map](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_SpecularMap.jpg)
+![Specular Map](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_SpecularMap.jpg)
 
 | *Field*                     | *Type*        | *Usage*
 | --------------------------- | ------------- | -------
@@ -112,7 +112,7 @@ The specular map allows you to change the colour of the specular reflection at t
 
 The specular tint and brightness values control the colour of the specular reflection at direct and glancing angles.
 
-![Specular Tint](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_SpecularTint.jpg)
+![Specular Tint](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_SpecularTint.jpg)
 
 | *Field*                   | *Type*            | *Usage*
 | ------------------------- | ----------------- | -------
@@ -125,7 +125,7 @@ The specular tint and brightness values control the colour of the specular refle
 
 These values are not the same as those in the shader model tag. Lightmaps are pre-calculated colours values baked into a bitmap, and as such the data required to calculate the specular attenuation correctly is not available. So to get the specular attenuation, the shader uses the luminosity of the diffuse lightmap to which the following values are then applied. You will need to try it out and choose values that are best for you. This isn't a realistic lighting algorithm by any means but it can produces reasonable results.
 
-![Specular Lighting](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_SpecularLighting.jpg)
+![Specular Lighting](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Environment_SpecularLighting.jpg)
 
 | *Field*                       | *Type*  | *Usage*
 | ----------------------------- | ------- | -------
@@ -140,7 +140,7 @@ The effect shader is a transparent shader used in particle systems. As such, you
 
 Effect depth fading allows you to soften the edges of your effects when close to opaque meshes, and when close to the camera. Depth fading relies upon the depth buffer in the GBuffer. If the GBuffer is disabled or unavailable, depth fading will not be used.
 
-![Depth Fade](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Effect_DepthFade.jpg)
+![Depth Fade](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Effect_DepthFade.jpg)
 
 | *Field*               | *Type*  | *Usage*
 | --------------------- | ------- | -------
@@ -150,5 +150,5 @@ Effect depth fading allows you to soften the edges of your effects when close to
 In-game, off-on comparison:
 ![http://forum.halomaps.org/index.cfm?page=topic&topicID=47823&start=387](https://i.imgur.com/nG48zF3.jpg)
 From: [http://forum.halomaps.org/index.cfm?page=topic&topicID=47823&start=387](http://forum.halomaps.org/index.cfm?page=topic&topicID=47823&start=387)
-[ImageBackup](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Effect_DepthFade_InGame.jpg)
-[WebpageBackup](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/OfflineWebpages/Halo%20Maps%20Forum%20Ifafudafi%20DepthFade.html)
+[ImageBackup](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/Effect_DepthFade_InGame.jpg)
+[WebpageBackup](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_ShaderExtension/OfflineWebpages/Halo%20Maps%20Forum%20Ifafudafi%20DepthFade.html)

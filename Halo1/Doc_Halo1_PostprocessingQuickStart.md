@@ -57,7 +57,7 @@ With your `my_tint.fx` file in the correct location we can compile the shader.
 
 Open a command prompt in your HEK installation directory (typically your Halo CE directory) and run OS\_Tool. You will see that OpenSauce extends Tool by including some new commands. The command we will be using is `compile-shader-postprocess`. This command compiles all of the .fx files in a directory and either creates new `shader_postprocess_generic` tags for them, or updates existing tags with the new shader code. In our case the post processes reside in the `data\postprocess\shaders` directory so the command will be `os_tool compile-shader-postprocess postprocess\shaders`. When the command is complete you will have a `my_tint.shader_postprocess_generic` tag in your `tags\postprocess\shaders` directory.
 
-![Shader Compile](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/ShaderCompile.jpg)
+![Shader Compile](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/ShaderCompile.jpg)
 
 ## 3. Set the shader variables in OS Guerilla
 
@@ -70,7 +70,7 @@ float4	tint_color = { 0.7f, 0.7f, 1.0f, 1.0f };
 
 Add an entry to the FLOATS block and set the name to `blend_amount`. Then set the upper bound field to 0.8. At runtime, the game will look for a variable in the shader named `blend_amount` and will set it's value to 0.8. For the `tint_color` variable you could add a FLOAT4S block, however since this is a colour it is more easily set by a colour picker, so add a COLORS block entry instead. As with with the float variable, set the name and upper bound value.
 
-![Shader Variables](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/ShaderVariables.jpg)
+![Shader Variables](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/ShaderVariables.jpg)
 
 When copying colour values from HLSL it is important to note that in HLSL a float4 stores a colour as RGBA, while in guerilla it is displayed as ARGB.
 
@@ -84,7 +84,7 @@ While still in OS Guerilla create a new `effect_postprocess_generic` tag. This t
 
 Next you need to add an entry to the SHADER INDICES block, changing the shader field to references your shader from the SHADERS block. The SHADER INDICES block is what defines the order your shaders are applied in. In this quick start guide you will only have one entry, but for more complicated effects you could have many more, even with some duplicate entries.
 
-![Effect](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/Effect.jpg)
+![Effect](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/Effect.jpg)
 
 With your shader added to both the SHADERS and SHADER INDICES blocks save your effect to `tags\postprocess\effects\my_tint.effect_postprocess_generic`.
 
@@ -102,7 +102,7 @@ The quad tessellation field controls how may quads make up the quad used for the
 The X and Y screen bounds controls the area of the screen that your effect is applied to. For your effect set both to 0 to 1.
 The activation operation field and ACTIVATION CONTROLS block controls when the effect is turned on and off according to specific events in the engine. If no activation control is added the effect instance will be applied by default so you can leave those options unchanged.
 
-![Effect Collection](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/EffectCollection.jpg)
+![Effect Collection](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/EffectCollection.jpg)
 
 Finally, save your effect collection tag to your maps scenario directory, such as `tags\levels\test\tutorial\tutorial.effect_postprocess_collection`.
 
@@ -110,24 +110,24 @@ Finally, save your effect collection tag to your maps scenario directory, such a
 
 To add OS specific tags to a map you have to first create two tags, a `project_yellow` tag and a `tag_collection` tag. First create a `tag_collection` tag and add a reference to your `effect_postprocess_collection` and save it in your scenarios directory to keep per map tags with their respective scenario.
 
-![Tag Collection](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/TagCollection.jpg)
+![Tag Collection](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/TagCollection.jpg)
 
 Next create a `project_yellow` tag and set the "scenario explicit references" field to the `tag_collection` you just saved, then save the `project_yellow` tag along side your scenario.
 
-![Project Yellow](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/ProjectYellow.jpg)
+![Project Yellow](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/ProjectYellow.jpg)
 
 Then open your maps scenario tag. At the very top you will see that the DON'T USE field is now a "project yellow definitions" field. That field takes a reference to the `project_yellow` tag you just created. Save everything and you are ready to compile your map.
 
-![Scenario](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/Scenario.jpg)
+![Scenario](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/Scenario.jpg)
 
 ## 7. Compile your map
 
 Whenever you create a map that uses OpenSauce you should compile it using the `build-cache-file-ex` command of os\_tool. This is because there are some behind the scenes processes that only occur when running `build-cache-file-ex` that are required for smooth running of the OpenSauce extensions. This does not however mean you have to use all of the features of `build-cache-file-ex`. Use `build-cache-file-ex "" false false false <your maps scenario>` and the map will not use the additional OpenSauce memory features.
 
-![Build Map](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/BuildMap.jpg)
+![Build Map](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/BuildMap.jpg)
 
 ## Finally
 
 Run your map in Halo CE with OpenSauce installed and your effect will be applied as soon as the map is loaded. An important point to make is that because the only things added to the map are some extra tags, it will still function just fine on a Halo setup that doesn't have OpenSauce installed!
 
-![Shader Variables](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/Result.jpg)
+![Shader Variables](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_PostprocessingQuickStart/Result.jpg)

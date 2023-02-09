@@ -18,7 +18,7 @@ In Halo, the lightmaps you are used to contain lighting data that is accumulated
 
 Directional lightmaps on the other hand uses 3 sets of lightmaps, with each lightmap accumulating lighting data from a different direction. These 3 lightmaps represent a rough approximation of the light in a hemisphere around each texel, which can then be sampled using a normal map to create normal mapped static lighting.
 
-![Comparison](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/Comparison.jpg)
+![Comparison](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/Comparison.jpg)
 
 To create these lightmaps you will need to use an external lighting method using 3ds MAX or Maya. This tutorial does this using 3ds MAX.
 
@@ -40,7 +40,7 @@ First we need to export our BSP.
 
 NOTE: The model exporter does *NOT* export bitmaps. You will need to export those yourself using [another program](https://opencarnage.net/index.php?/topic/7877-mozz-editing-kit-mek/).
 
-![Comparison](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/ModelExtractor_BSP.jpg)
+![Comparison](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/ModelExtractor_BSP.jpg)
 
 Next we need to export our scenario. This will export all of the GBX models that are used in the scenario and will create COLLADA files that instantiate those models.
 
@@ -52,7 +52,7 @@ Next we need to export our scenario. This will export all of the GBX models that
 6. Select Add Job and choose your scenario.
 7. Wait for all jobs to be completed.
 
-![Comparison](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/ModelExtractor_Scenario.jpg)
+![Comparison](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/ModelExtractor_Scenario.jpg)
 
 ## 3ds MAX
 
@@ -68,7 +68,7 @@ When you installed the OS HEK a MAXScripts director was added to your Halo CE di
 
 This should now persist between sessions.
 
-![3ds MAX UI Customize](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_Customize.jpg)
+![3ds MAX UI Customize](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_Customize.jpg)
 
 ### Model Import
 
@@ -94,15 +94,15 @@ To clean up the imported shaders (do a quick render and the textures will be was
 
 Add lighting to your scene as you see fit. Once finished you can render your lightmaps.
 
-![3ds MAX Lighting](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_Lighting.jpg)
+![3ds MAX Lighting](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_Lighting.jpg)
 
 1. Using "Select by Name", select your BSP meshes in order from 0 to whatever, ignoring the transparent meshes object with -1 as it's index.
 
-![3ds MAX Selected Meshes](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_SelectedMeshes.jpg)
+![3ds MAX Selected Meshes](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_SelectedMeshes.jpg)
 
 2. Open the Lightmap Renderer (the button added to your UI previously).
 
-![3ds MAX Lightmap Renderer](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_LightmapRenderer.jpg)
+![3ds MAX Lightmap Renderer](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/3dsMAX_LightmapRenderer.jpg)
 
 3. Select Setup Objects. This will add render to texture elements to your meshes for baking the lighting data.
 4. Select Import Bitmap Sizes and choose the lmsz file created for your BSP. This will set up the target texture size for each mesh.
@@ -126,9 +126,9 @@ The last steps to add the lightmaps to your map are as follows:
 3. Add a Lightmap Set
 4. Point the lightmap tag references to the relevant bitmaps.
 
-![Guerilla Scenario](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/Guerilla_Scenario.jpg)
+![Guerilla Scenario](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/Guerilla_Scenario.jpg)
 
 5. Save and compile your map using build-cache-file-ex.
 6. Play your map!
 
-![Complete](https://github.com/yumiris/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/Complete.jpg)
+![Complete](https://github.com/MirisWisdom/OpenSauce/blob/OSWikiMedia/Halo1/images/Doc_Halo1_DirectionalLightmaps/Complete.jpg)

@@ -4,7 +4,7 @@ Both the game and editor extensions use XML files to store user-configurable set
 
 # Halo1_CE
 
-You can reference the game [template file](https://github.com/yumiris/OpenSauce/blob/master/OpenSauce/Halo1/Halo1_CE/YeloSettingsTemplate.xml) for a low level break down of what settings are stored and used by the game.
+You can reference the game [template file](https://github.com/MirisWisdom/OpenSauce/blob/master/OpenSauce/Halo1/Halo1_CE/YeloSettingsTemplate.xml) for a low level break down of what settings are stored and used by the game.
 
 Upon running OS with the game for the first time, two XML files will be created in your `My Documents\My Games\Halo CE\OpenSauce\` folder: `OS_Settings.User.xml` and `OS_Settings.Server.xml`. One file `OS_Settings.PostProcessing.xml` will be present after installing OS as it has no options that are set by the runtime.
 
